@@ -1,0 +1,8 @@
+Hello my name is Akash 
+I am Looking for a job 
+I have worked on data analytics projects using Python and SQL, 
+ where I performed data cleaning, preprocessing, and transformation. 
+I understand ETL and data pipeline workflows theoretically, and I am currently building my practical knowledge of BigQuery and cloud data engineering. 
+first line 
+second line 
+third line 
